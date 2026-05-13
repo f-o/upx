@@ -1,0 +1,28 @@
+{
+    "num_screenshots": 6,
+    "screenshot_start_time": 10,
+    "mediainfo_file": "~/mediainfo.txt",
+    "description_file": "~/description.txt",
+    "torrent_output_dir": "~/",
+    "image_hosts": {
+        "catbox": {
+            "name": "Catbox",
+            "endpoint": "https://catbox.moe/user/api.php",
+            "userhash": ""
+        },
+        "imgbb": {
+            "name": "ImgBB",
+            "endpoint": "https://api.imgbb.com/1/upload",
+            "api_key": ""
+        },
+        "ptscreens": {
+            "name": "PtScreens",
+            "endpoint": "https://ptscreens.com/api/1/upload",
+            "api_key": ""
+        }
+    },
+    "description_template": "[size=3]Previews[/size][spoiler]\n[align=center]\n{screenshots}\n[/align]\n[/spoiler]\n\n[size=3]Mediainfo[/size][spoiler]\n[code]{mediainfo}[/code]\n[/spoiler]",
+    "last_image_host": "",
+    "last_tracker_name": "",
+    "last_tracker_announce_url": ""
+}
